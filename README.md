@@ -8,7 +8,7 @@
 ![Expiriance](https://skillicons.dev/icons?i=raspberrypi,arduino)
 
 ## Languages
-![Skills](https://skillicons.dev/icons?i=python,go,js,html,css)
+![Skills](https://skillicons.dev/icons?i=python,java,js,html,css)
 
 ## GitHub Stats
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=willfreyman)
