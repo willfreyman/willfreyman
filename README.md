@@ -1,5 +1,5 @@
 
-# Hi, I'm Will
+# Hello, I'm Will Freyman!
 
 ## About Me
 - Pentesting / hardware / ESP32
